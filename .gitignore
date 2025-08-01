@@ -1,0 +1,32 @@
+# VS Code settings
+.vscode/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environment folders
+.venv/
+env/
+venv/
+
+# Test / coverage reports
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Environment variables / secrets
+*.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# OS-specific files
+.DS_Store
+Thumbs.db
